@@ -1,0 +1,2 @@
+Welcome to the SimpleRecyclerView wiki!
+![Firestore Structure](https://raw.githubusercontent.com/SabithPkcMnr/SimpleRecyclerView/master/screenshots/Sabith%20Pkc%20Mnr%20RecyclerView%20Sample%20Project%20FIrestore%20Structure.png)
